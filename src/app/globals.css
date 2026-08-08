@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   THE LIVE EVENT STUDIO — design tokens
+   (the validated workshop landing page design)
+--------------------------------------------------------------------------- */
+:root {
+  --bg: #fafaf7; /* warm off-white page background */
+  --surface: #ffffff; /* card background */
+  --ink: #1a1a1a; /* main text */
+  --ink-soft: #5a564f; /* secondary text */
+  --ink-faint: #9a958c; /* faint text (labels, footers) */
+  --line: #ececea; /* hairline borders */
+  --accent: #c84a2a; /* terracotta accent */
+  --accent-strong: #b03e20; /* accent hover */
+  --accent-soft: #f5e2d4; /* soft peach */
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: var(--font-inter-tight), -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-inter-tight), -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}

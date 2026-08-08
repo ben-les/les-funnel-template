@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Hero image placeholder">
+  <rect width="1200" height="675" fill="#e2e8f0"/>
+  <rect x="40" y="40" width="1120" height="595" fill="none" stroke="#cbd5e1" stroke-width="3" stroke-dasharray="12 10"/>
+  <text x="600" y="320" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#64748b" text-anchor="middle">Your hero image</text>
+  <text x="600" y="372" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#94a3b8" text-anchor="middle">Replace public/hero.svg with your photo</text>
+</svg>
